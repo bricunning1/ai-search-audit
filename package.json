@@ -1,0 +1,14 @@
+{
+  "name": "ai-search-audit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Checks from outside whether AI search crawlers can reach and read a website. No dependencies, no API keys.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "audit": "node tools/ai-audit.mjs",
+    "test": "node --test \"tools/**/*.test.mjs\""
+  }
+}
