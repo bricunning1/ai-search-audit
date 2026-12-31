@@ -50,8 +50,8 @@ proof that the real crawler is blocked.
   the site out of that assistant's answers.
 - **It is paced.** One request a second. If Common Crawl answers "too many requests", the lookup stops
   and is never retried.
-- **Every failing path is tested** against a local stand-in website, so the tests send nothing to
-  anyone's real site.
+- **It is tested on broken sites.** The tests build healthy and broken stand-in websites on your own
+  computer, so they send nothing to anyone's real site.
 
 ```bash
 npm test
